@@ -1,0 +1,6 @@
+{
+  "name": "Travel Destination Finder",
+  "description": "Find your perfect holiday destination by answering a few simple questions. Get personalized travel itineraries, local transport guides, and safety tips powered by Gemini 3.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
